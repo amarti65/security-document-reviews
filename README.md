@@ -10,10 +10,10 @@ The aim is to be useful to the authors and to the people who have to implement t
 
 | Document | Version | Scope | Status |
 |---|---|---|---|
-| RAND, *Securing AI Model Weights* | RR-A2849-1 (Nevo et al., 2024) | Security-measure category labels, NIST CSF tag consistency, attack-vector counts | Checks completed December 2026; owner notification pending |
-| RAND, *Achieving AI Model Weight Security Level 3 (SL3)* | RR-A4704-1 and data release (Aguirre et al., 2026) | Control-family labels, control ID formats, control-to-threat mapping conventions | Checks completed December 2026; owner notification pending |
-| *SL5 Standard for AI Security* | OSCAL profile v0.1.4 (December 2026) and its base control catalogs | Parameter completeness, profile resolution, control title and ID integrity, placement of facility requirements | Checks completed December 2026; owner notification pending |
-| RAISE Act 2.0 | To be confirmed | To be confirmed | Presented to the AI Safety Governance Club (funded by BlueDot), November 2026 ([recording](https://www.youtube.com/watch?v=tStQNihA9OI)); write-up planned |
+| [RAND, *Securing AI Model Weights*](rand-rr-a2849-1/) | RR-A2849-1 (Nevo et al., 2024) | Security-measure category labels, NIST CSF tag consistency, attack-vector counts | Checks completed December 2026; owner notification pending |
+| [RAND, *Achieving AI Model Weight Security Level 3 (SL3)*](rand-rr-a4704-1/) | RR-A4704-1 and data release (Aguirre et al., 2026) | Control-family labels, control ID formats, control-to-threat mapping conventions | Checks completed December 2026; owner notification pending |
+| [*SL5 Standard for AI Security*](sl5-v0.1.4/) | OSCAL profile v0.1.4 (December 2026) and its base control catalogs | Parameter completeness, profile resolution, control title and ID integrity, placement of facility requirements | Checks completed December 2026; owner notification pending |
+| [RAISE Act 2.0](raise-act-2.0/) | To be confirmed | To be confirmed | Presented to the AI Safety Governance Club (funded by BlueDot), November 2026 ([recording](https://www.youtube.com/watch?v=tStQNihA9OI)); write-up planned |
 
 Findings are shared with each document's owners first and posted here afterwards.
 
@@ -24,6 +24,7 @@ The first three reviews grew out of an LLM mapping of SL5 controls to RAND attac
 - **Primary sources.** Reviews work from the primary published files, with the version and date recorded.
 - **Reproducibility.** Each finding cites the page, section or file and the exact passage, and states what it conflicts with, so anyone can check it.
 - **Verified versus inferred.** What was verified directly is kept separate from what is inferred.
+- **One format.** Every finding is recorded with the same fields; see the [finding template](TEMPLATE.md).
 - **Classification.** Each finding is classed as *editorial* (labeling, cross-reference, versioning) or *substantive* (affects how a control or threat would be interpreted or applied). Severity is not assigned: these are document findings, not vulnerability reports.
 - **Coordinated disclosure.** Findings are sent to the document owners first, with a 30-day response window. The review is published after that window together with the owners' response, or a note that none was received.
 
