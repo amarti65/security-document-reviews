@@ -30,7 +30,7 @@ The first three reviews grew out of an LLM mapping of SL5 controls to RAND attac
 
 ## Reviewer
 
-Anthony Martini. Former CISA assessment lead (NIST SP 800-53); AISB 2026.
+Anthony Martini, CISSP, CEH. Former CISA assessment team lead (NIST SP 800-53 assessments); M.S. Computer Science; [AI Security Bootcamp (AISB)](https://aisb.dev/) 2026.
 
 ## License
 
