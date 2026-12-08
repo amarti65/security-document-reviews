@@ -28,6 +28,6 @@ The first review grew out of an LLM mapping of SL5 controls to RAND attack vecto
 
 Anthony Martini
 
-## Licence
+## License
 
 Text in this repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
