@@ -13,7 +13,7 @@ The aim is to be useful to the authors and to the people who have to implement t
 | RAND, *Securing AI Model Weights* | RR-A2849-1 (Nevo et al., 2024) | Security-measure category labels, NIST CSF tag consistency, attack-vector counts | Checks completed December 2026; owner notification pending |
 | RAND, *Achieving AI Model Weight Security Level 3 (SL3)* | RR-A4704-1 and data release (Aguirre et al., 2026) | Control-family labels, control ID formats, control-to-threat mapping conventions | Checks completed December 2026; owner notification pending |
 | *SL5 Standard for AI Security* | OSCAL profile v0.1.4 (December 2026) and its base control catalogs | Parameter completeness, profile resolution, control title and ID integrity, placement of facility requirements | Checks completed December 2026; owner notification pending |
-| RAISE Act 2.0 | To be confirmed | To be confirmed | Issues noted; write-up planned |
+| RAISE Act 2.0 | To be confirmed | To be confirmed | Presented to the AI Safety Governance Club (funded by BlueDot), November 2026 ([recording](https://www.youtube.com/watch?v=tStQNihA9OI)); write-up planned |
 
 Findings are shared with each document's owners first and posted here afterwards.
 
