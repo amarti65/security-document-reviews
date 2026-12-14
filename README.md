@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/github/license/amarti65/security-document-reviews)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/amarti65/security-document-reviews)](https://github.com/amarti65/security-document-reviews/commits/main)
 [![Covers: RAND, SL5, RAISE Act](https://img.shields.io/badge/covers-RAND%20%C2%B7%20SL5%20%C2%B7%20RAISE%20Act-orange)](#reviews)
-[![Method: consistency review](https://img.shields.io/badge/method-consistency%20review-informational)](#method)
+[![Type: technical review](https://img.shields.io/badge/type-technical%20review-informational)](#method)
 
 Independent, unsolicited technical reviews of published security and AI governance documents: standards, control catalogs, threat models and legislation.
 
