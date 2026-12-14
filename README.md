@@ -1,5 +1,8 @@
 # Security Document Reviews
 
+[![License](https://img.shields.io/github/license/amarti65/security-document-reviews)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/amarti65/security-document-reviews)](https://github.com/amarti65/security-document-reviews/commits/main)
+
 Independent, unsolicited technical reviews of published security and AI governance documents: standards, control catalogs, threat models and legislation.
 
 Each review reads a document closely and records where it disagrees with itself or with the sources it builds on: a category that changes name between sections, a count that differs between the text and a table, a requirement that cannot be assessed as written, a reference that does not resolve. Findings cover internal consistency, normative references, terminology and control-to-threat traceability.
